@@ -1,0 +1,6 @@
+{
+  "name": "VOICEBRIDGE",
+  "description": "AI-powered voice accessibility and web navigation assistant helping people interact with websites using natural speech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
